@@ -1,0 +1,99 @@
+body{
+    margin:0;
+    padding:0;
+}
+nav{
+    background:linear-gradient(rgb(197, 129, 250),#9d7cf7b3,rgba(128, 128, 250, 0.402));
+    border-bottom-left-radius: 23px;
+    border-bottom-right-radius: 23px;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+    
+    
+}
+.button{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    
+    
+}
+.button a{
+    
+    text-decoration: none;
+    color:rgb(255, 0, 136);
+    background-color: aqua;
+    padding:8px;
+    margin:8px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgb(233, 71, 71);
+
+}
+.logo h1{
+    font-size: 18px;
+    background-color:rgb(255, 0, 136);
+    color:aqua;
+    padding:8px;
+    margin:8px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px aqua;
+}
+.account img{
+    width:50px ;
+    height: 50px;
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+@media (max-width: 768px){
+    .logo h1{
+        font-size: 16px;
+    }
+
+    .button a{
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .account img{
+        width: 45px;
+        height: 45px;
+    }
+}
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+@media (max-width: 480px){
+
+    nav{
+        display: flex;
+        flex-wrap: wrap;       /* wajib */
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .logo{
+        order: 1;
+    }
+
+    .button{
+        order: 2;
+        width: 100%;           /* biar full satu baris */
+        justify-content: center;
+    }
+
+    .account{
+        order: 3;              /* turun ke bawah */
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .account img{
+        width: 38px;
+        height: 38px;
+    }
+}
